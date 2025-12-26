@@ -1,0 +1,77 @@
+# ===========================
+# ⚛️ React + Vite Frontend
+# ===========================
+
+# Dependências
+node_modules/
+
+# Build de produção
+dist/
+
+# Cache do Vite
+.vite/
+vite.config.ts.timestamp-*
+
+# Arquivos temporários do editor
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Arquivos de cache
+.cache/
+.tmp/
+temp/
+
+# Configurações do ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Backups e arquivos temporários
+*.bak
+*.tmp
+
+# Cobertura de testes
+coverage/
+.nyc_output/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Configurações de IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# ===========================
+# 🧪 ESLint / Lint Cache
+# ===========================
+.eslintcache
+
+# ===========================
+# 📸 Arquivos de build de preview
+# ===========================
+*.tar.gz
+*.zip
+
+# ===========================
+# 🧱 Outros
+# ===========================
+# Build do preview do Vite
+preview/
